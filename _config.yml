@@ -1,0 +1,8 @@
+# GitHub Pages репозитория freader-public/freader-public.github.io
+# (https://freader-public.github.io). Исходник — папка site/ приложения.
+title: FReader
+description: Читалка электронных книг для iPhone, iPad и Android
+lang: ru
+theme: jekyll-theme-primer
+exclude:
+  - README.md
